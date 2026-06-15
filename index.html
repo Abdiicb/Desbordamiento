@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desbordamiento css</title>
+
+    <style>
+        p{
+            margin: 20;
+        }
+        
+        #desbordamiento-auto{
+            width: 300px;
+            height: 300px;
+            background-color: yellow;
+
+            overflow: auto;
+        }
+
+        #desbordamiento-scroll{
+            width: 300px;
+            height: 300px;
+            background-color: #7eff39;
+            
+            overflow: scroll;
+        }
+
+        #desbordamiento-visible{
+            width: 300px;
+            height: 300px;
+            background-color: #2e49e0;
+            
+            overflow: visible;
+        }
+
+        #desbordamiento-hidden{
+            width: 300px;
+            height: 300px;
+            background-color: #d821c0;
+            
+            overflow: hidden;
+        }
+        
+        #despliegue{
+            column-count: 3;
+            column-gap: 5rem;
+            column-rule: 5px solid blue;
+        }
+
+    </style>
+
+</head>
+<body>
+    
+    <h1>Ejemplos desbordamiento</h1>
+    <div id="desbordamiento-auto">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!</p>
+    </div>
+
+    <div id="desbordamiento-scroll">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!</p>
+    </div>
+
+    <div id="desbordamiento-hidden">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!</p>
+    </div>
+
+    <div id="despliegue">
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!
+        </p>
+    </div>
+
+    <div id="desbordamiento-visible">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur dolor, vel fuga obcaecati, commodi id doloribus optio, quia iure explicabo cum ullam nobis harum? Error quidem quasi quod quisquam quo!</p>
+    </div>
+
+
+
+</body>
+</html>
